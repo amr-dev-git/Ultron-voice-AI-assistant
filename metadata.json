@@ -1,0 +1,6 @@
+{
+  "name": "Ultron",
+  "description": "Local-first personal AI assistant with a reactive neural orb HUD, voice I/O, local codex context memory, privacy redaction, device automation, and hybrid on-device + Gemini cloud intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
