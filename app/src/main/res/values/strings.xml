@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultron</string>
+    <string name="composer_placeholder">Ask Ultron or issue a command…</string>
+    <string name="mic_permission_rationale">Microphone access lets Ultron transcribe your voice locally on your device.</string>
+    <string name="nav_codex">Codex</string>
+    <string name="nav_hud">Core HUD</string>
+    <string name="nav_settings">Privacy</string>
+    <string name="nav_tools">Tools</string>
+    <string name="orb_approval_required">Confirmation Required</string>
+    <string name="orb_error">Attention Required</string>
+    <string name="orb_executing_tool">Executing Device Action…</string>
+    <string name="orb_listening">Listening…</string>
+    <string name="orb_speaking">Speaking…</string>
+    <string name="orb_tap_to_speak">Tap Neural Core to speak</string>
+    <string name="orb_thinking_cloud">Gemini Cloud Reasoning…</string>
+    <string name="orb_thinking_local">Local Codex Routing…</string>
+    <string name="privacy_notice_cloud_image">Images attached to cloud prompts are sent to Gemini via Firebase App Check.</string>
+</resources>

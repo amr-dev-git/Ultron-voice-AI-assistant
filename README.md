@@ -1,22 +1,19 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Ultron — Open-Source Personal AI Assistant for Android
 
-# Run and deploy your AI Studio app
+Ultron is a local-first, privacy-focused Android assistant built with Kotlin, Jetpack Compose, Material 3, Room, and hybrid on-device + Firebase AI Logic reasoning.
 
-This contains everything you need to run your app locally.
+## Key Features
+- **Zero Robotic Voice**: Built-in robotic Android `TextToSpeech` is completely removed.
+- **Google Voice AI (BYOK + Model Selector)**: Enter your own Google AI / Gemini API key and choose your TTS model (`gemini-3.8-flash-tts`, `gemini-3.8-flash-lite-tts`, `gemini-3.1-flash-tts-preview`, `gemini-2.5-flash-preview-tts`, or a custom model ID) and natural human voice (`Aoede`, `Kore`, `Sulafat`, `Leda`, `Zephyr`, `Charon`).
+- **ElevenLabs AI (BYOK)**: Optionally switch to your own ElevenLabs API key and Voice or Agent ID with live voice sync and tuning sliders.
+- **Hindi Soulful & Multilingual Personas**: Default warm, natural Hindi/Hinglish companion tone alongside English Warm and Calm Companion presets.
+- **Encrypted Local Codex Vault**: Personal memories and BYOK voice API keys are encrypted on-device with AndroidKeyStore AES-256-GCM and excluded from cloud backups.
+- **Hybrid On-Device Routing & Privacy Redactor**: Instant device actions (telemetry, flashlight, volume, alarm, app launcher, math, time) run locally; secrets, OTPs, and optional PII are redacted before cloud prompts.
 
-View your app in AI Studio: https://ai.studio/apps/703f3a1d-9901-4df9-affa-0cfa9ff7a05d
+## Open-Source Setup
+1. Open the project in Android Studio and build/run.
+2. In **Privacy** settings inside the app, enter your own **Google Voice API key** (and pick a model + voice) or your own **ElevenLabs API key**.
+3. No secret keys are hardcoded or packaged in the APK.
 
-## Run Locally
-
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
-
-
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+## License
+MIT License — see `LICENSE`.
